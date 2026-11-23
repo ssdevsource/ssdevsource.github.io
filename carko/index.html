@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CarKo - The Car Companion</title>
+<meta name="description" content="Безплатно Android приложение за разходите, реалния разход на гориво и обслужването на колата. Снимаш касовата бележка и зареждането се попълва само.">
+<link rel="icon" href="icon.png">
+<meta property="og:title" content="CarKo - The Car Companion">
+<meta property="og:description" content="Разходите, реалният разход на гориво и обслужването на колата в едно безплатно Android приложение.">
+<meta property="og:image" content="https://ssdevsource.github.io/carko/shot-1.jpg">
+<meta property="og:type" content="website">
+<style>
+  :root { --bg:#f6f8fe; --card:#ffffff; --ink:#1b1f2a; --muted:#5a6273; --accent:#3c5a9a; --accent-ink:#ffffff; --line:#dde3f0; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#11141b; --card:#1b1f2a; --ink:#e6e9f2; --muted:#a3abbd; --accent:#a9c2ff; --accent-ink:#0f1a33; --line:#2b3242; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width:960px; margin:0 auto; padding:40px 16px 56px; }
+  header { display:flex; gap:20px; align-items:center; }
+  header img { width:88px; height:88px; border-radius:22px; box-shadow:0 2px 10px rgba(0,0,0,.12); }
+  h1 { font-size:30px; line-height:1.2; margin:0 0 4px; }
+  .sub { color:var(--muted); margin:0; }
+  .cta { display:inline-block; margin:28px 0 8px; padding:14px 26px; border-radius:999px; background:var(--accent); color:var(--accent-ink); font-weight:600; text-decoration:none; }
+  .cta:hover { filter:brightness(1.08); }
+  .note { color:var(--muted); font-size:14px; margin:0 0 32px; }
+  .shots { display:grid; grid-template-columns:repeat(3, 1fr); gap:14px; margin:0 0 36px; }
+  .shots img { width:100%; border-radius:18px; border:1px solid var(--line); }
+  @media (max-width:640px) { .shots { grid-template-columns:repeat(3, 70%); overflow-x:auto; scroll-snap-type:x mandatory; } .shots img { scroll-snap-align:start; } header { align-items:flex-start; } h1 { font-size:25px; } }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:14px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:18px 20px; }
+  .card h2 { font-size:17px; margin:0 0 6px; }
+  .card p { margin:0; color:var(--muted); font-size:15.5px; }
+  footer { margin-top:40px; color:var(--muted); font-size:14px; }
+  footer a { color:inherit; }
+  .en { margin-top:28px; color:var(--muted); font-size:15px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="icon.png" alt="Иконата на CarKo">
+    <div>
+      <h1>CarKo - The Car Companion</h1>
+      <p class="sub">Колко ти струва колата наистина. Безплатно приложение за Android.</p>
+    </div>
+  </header>
+
+  <a class="cta" href="https://play.google.com/store/apps/details?id=bg.zuck.kolata">Изтегли от Google Play</a>
+  <p class="note">Безплатно, без регистрация. На български, английски, немски, гръцки и румънски.</p>
+
+  <div class="shots">
+    <img src="shot-1.jpg" alt="Таблото: реален разход, сроковете и последните 6 месеца" loading="lazy">
+    <img src="shot-2.jpg" alt="Гориво: снимаш бележката, зарежданията по месеци" loading="lazy">
+    <img src="shot-3.jpg" alt="Обслужване: следващото в дни, графикът на модела" loading="lazy">
+  </div>
+
+  <div class="grid">
+    <div class="card"><h2>Снимаш бележката</h2><p>Литрите, цената и датата се попълват сами. QR кодът на бележката дава точната сума, дори с отстъпката от картата за лоялност.</p></div>
+    <div class="card"><h2>Реален разход</h2><p>Смята се от пълен до пълен резервоар, отделно за газ и бензин. Виждаш колко струват 100 км и колко изминаваш с пълен резервоар.</p></div>
+    <div class="card"><h2>Цени наблизо</h2><p>Шофьорите подават цените анонимно. Където още няма, стои средната цена от седмичния бюлетин на ЕК.</p></div>
+    <div class="card"><h2>Обслужване по модела</h2><p>Графикът се нагласява по колата и двигателя: ремък или верига, масло, свещи. Напомня за ГО, каско, преглед и винетка.</p></div>
+    <div class="card"><h2>Няколко коли и семейство</h2><p>Водиш повече от една кола и можеш да я споделиш с близките си. Историята от Fuelio и Drivvo се внася с един файл.</p></div>
+    <div class="card"><h2>Данните са твои</h2><p>Всичко стои в телефона. Изнасяш го в Excel, когато поискаш. Има уиджет и версия за коли с вградена система на Google.</p></div>
+  </div>
+
+  <p class="en">English: CarKo tracks your car's costs, real fuel consumption and service schedule. Scan a fuel receipt and the fill-up fills itself in. Free on Google Play.</p>
+
+  <footer>
+    <p>CarKoLabs · <a href="mailto:carkolabs@gmail.com">carkolabs@gmail.com</a> · <a href="../kolata/privacy/">Политика за поверителност</a></p>
+  </footer>
+</main>
+</body>
+</html>
